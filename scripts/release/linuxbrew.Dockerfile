@@ -13,7 +13,7 @@
 # findings.
 
 # Basic setup for brew
-FROM debian
+FROM debian:trixie-20260803@sha256:34cd9e9fd437c0a095ec39cb2e73422c9f30821b0d0848ed74fd0d43bae4d958
 RUN apt-get -y update
 RUN apt-get -y install curl git procps build-essential
 RUN curl -O https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh
